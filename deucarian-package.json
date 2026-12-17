@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.activity-visualization",
-  "displayName": "Deucarian Activity Visualization",
+  "displayName": "KernKit Activity Visualization",
   "ownedCapabilities": [
     "activity-model-visualization"
   ],
