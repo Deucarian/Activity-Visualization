@@ -1,4 +1,4 @@
-# Deucarian Activity Visualization
+# KernKit Activity Visualization
 
 `com.deucarian.activity-visualization` turns normalized flat Activity model
 membership into deterministic, full-replacement visibility plans. One
